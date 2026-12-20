@@ -1,0 +1,39 @@
+# Be1lnash — Sasha (Саша)
+
+> Personal portfolio, hardware lab, and freelance brief builder for Be1lnash (Саша, 20 y.o., Orekhovo-Zuyevo / Likino-Dulevo, Moscow Oblast). Focus: Arch Linux + KDE Plasma, Yandex Station Mini 3 custom firmware R&D, macOS-to-Linux app porting, 3D printing on Two Trees Sapphire Pro, self-hosted Orange Pi / home server setups, and 6 AI coding agents.
+
+Note: This is an optional community discovery file. Content is strictly factual and matches the rendered portfolio.
+
+## Key Sections
+- Main & quick contacts (`#main`)
+- Devices, peripherals & 6 AI agents (`#setup`) — includes interactive Blender 5.3 3D Oppo K13 Turbo Pro
+- Projects & freelance work (`#projects`)
+- Games & IDs (`#games`) — Rob Run (Steam), PUBG Mobile (`5711470873`), Mobile Legends (`1920634435 (6958)`)
+- Freelance services & Telegram brief builder (`#services`)
+- Contacts (`#contacts`)
+
+## Public Profiles
+- Telegram: https://t.me/go_minetik (`@go_minetik`)
+- MAX: https://max.ru/u/f9LHodD0cOIcG5D5pH12xh1hZ4ukDFVFmBiC87whk-sYLWjao2uKFwTO71E
+- GitHub: https://github.com/Belnash3
+- Steam: https://steamcommunity.com/id/belnash/
+- Discord: `be1lnash` (`494598936904990740`)
+- Email: `be1lnash2416@gmail.com`
+
+## Hardware & Gear
+- Main PC: Arch Linux + KDE Plasma, Xeon E5-2650 v4, Radeon RX 5500 XT 8GB, 32GB DDR4, 512GB SSD
+- Laptop: Omarchy, Intel Core i5 (4th gen), Radeon 520M, 8GB DDR3L, 256GB SSD
+- Home Server: Intel Celeron J1900, 8GB DDR3L, 512GB HDD
+- Smart Home Lab: Orange Pi Zero 2 W (4GB RAM, 64GB SD)
+- Phone: Oppo K13 Turbo Pro (ColorOS 17 / Android 17, Snapdragon 8s Gen 4, 6.8" AMOLED 2800x1280 120Hz 1600 nits, 12GB LPDDR5X / 256GB UFS 4.0, 7000 mAh, active cooling fan ~18k RPM + VC)
+- 3D Printer: Two Trees Sapphire Pro (CoreXY)
+- Smart Speaker: Yandex Station Mini 3
+- Peripherals: Ajazz AJ820 DIY RGB (white), Ajazz AJ159 Apex, Envonix USB (white RGB), Microsoft LifeCam HD-3000, Samsung Galaxy Buds2 Pro
+
+## AI Agents & Assistants
+- Google Antigravity (https://antigravity.google/)
+- ChatGPT Desktop (https://chatgpt.com/ru-RU/download/)
+- DSH / DeepSeek Harness (https://www.deepseek.com/en/harness/)
+- Astra AI Assistant (https://knice.tech/)
+- OpenCode (https://opencode.ai/)
+- ZCode (https://zcode.z.ai/en)
